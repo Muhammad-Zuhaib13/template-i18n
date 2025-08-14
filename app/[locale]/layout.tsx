@@ -24,7 +24,7 @@ const NohemiRegular = localFont({
   variable: "--font-nohemi-regular",
 });
 
-const NohemiMMedium = localFont({
+const NohemiMedium = localFont({
   src: [
     {
       path: "../fonts/Nohemi-Medium-500.otf",
@@ -111,7 +111,7 @@ export default function LocaleLayout({
     ${DINAlternateMedium.variable} 
     ${DINAlternateRegular.variable} 
     ${NohemiRegular.variable} 
-    ${NohemiMMedium.variable} 
+    ${NohemiMedium.variable} 
     ${NohemiSemiBold.variable} 
     font-sans light
   `}

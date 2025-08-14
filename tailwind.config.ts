@@ -13,9 +13,9 @@ const config: Config = {
         DINAMedium: ["var(--font-din-alternate-medium)"],
         DINARegular: ["var(--font-din-alternate-regular)"],
         poppins: ['Poppins', 'sans-serif'],
-       nohemiRegular: ["var(--font-nohemi-regular)"],
-  nohemiMMedium: ["var(--font-nohemi-medium)"],
-  nohemiSemiBold: ["var(--font-nohemi-semibold)"],
+        nohemiRegular: ["var(--font-nohemi-regular)"],
+        nohemiMedium: ["var(--font-nohemi-medium)"],
+        nohemiSemiBold: ["var(--font-nohemi-semibold)"],
 
       },
       colors: {

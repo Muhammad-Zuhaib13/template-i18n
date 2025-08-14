@@ -4,7 +4,6 @@
 html {
   scroll-behavior: smooth;
 }
-
 * {
   margin: 0;
   padding: 0;
@@ -12,40 +11,22 @@ html {
 }
 body {
   overflow-x: hidden;
+  scroll-behavior: smooth;
+  transition-property: opacity, transform, filter, background;
+  transition-timing-function: ease-in-out;
+  transition-duration: 500ms;
+}
+input[type='text'],
+input[type='password'],
+input[type='email'],
+input[type='search'],
+textarea {
+  font-size: 16px !important;
 }
 :root{
   --font-size-heading:36px;
   --line-height-heading:48px;
-   /* Custom Defines from here  */
 
-  /* --font-size-navbar:16px;
-  --line-height-navbar:100%; */
-
-  /* --line-height-navbar-variant-2:24px;   */
-
-  /* --font-size-btn:14px;
-  --line-height-btn:18px; 
-
-  
-  --font-size-counter-text:64px;
-  --line-height-counter-text:76.8px;
-  
-  
-  --font-size-counter-para:16px;   
-  --line-height-counter-para:21px; 
-  
-  --font-size-section-title:32px;
-  --line-height-section-title:21px;
-
-  --font-size-section-desc:20px;
-  --line-height-section-desc:30px;
-
-  --font-size-card-title:24px;
-  --line-height-card-title:20px;
-
-  --font-size-card-desc:16px;
-  --line-height-card-desc:24px; 
-  */
   --font-size-navigation:16px;
   --line-height-navigation:16px;
 
@@ -106,25 +87,46 @@ body {
   --color-secondary-4:#FFC000;
   --color-secondary-5:#8E8E93;
   --color-secondary-6:#40E2D2;
-  --color-secondary-7:#50D88D;
-  
-
-
-
-  
+  --color-secondary-7:#50D88D;  
 
 }
 .light {
-  --primary: #29b6a3;
-  --secondary: #112138;
-  --background: #f8fafc;
-
-  --text-primary: #252d3e;
+  
+  --color-primary-1:#FFFFFF;
+  --color-primary-2:#FF7800;
+  --color-primary-3:#D1D1D6;
+  --color-primary-4:#2D13EA;
+  --color-secondary-1:#FFF5EA;
+  --color-secondary-2:#1B1B1B;
+  --color-secondary-3:#5D5D5D;
+  --color-secondary-4:#FFC000;
+  --color-secondary-5:#8E8E93;
+  --color-secondary-6:#40E2D2;
+  --color-secondary-7:#50D88D;
 }
 .dark {
-  --primary: white;
-  --secondary: blue;
-  --background: #0f172a;
+  --color-primary-1:#FFFFFF;
+  --color-primary-2:#FF7800;
+  --color-primary-3:#D1D1D6;
+  --color-primary-4:#2D13EA;
+  --color-secondary-1:#FFF5EA;
+  --color-secondary-2:#1B1B1B;
+  --color-secondary-3:#5D5D5D;
+  --color-secondary-4:#FFC000;
+  --color-secondary-5:#8E8E93;
+  --color-secondary-6:#40E2D2;
+  --color-secondary-7:#50D88D;
+}
 
-  --text-primary: #f1f2f3;
+.flash-animation {
+  animation: flash 1.6s infinite ease-in-out;
+}
+@keyframes flash {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
 }
