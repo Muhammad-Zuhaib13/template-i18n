@@ -1,0 +1,33 @@
+{
+  
+  "Layout": {
+    "metaData": {
+      "title": "OIA",
+      "description": "OIA was established on 4th June 2020, by the merger of the 'state General Reserve Fund' and 'Oman Investment Fund', under the Royal Decree No. 61/2020. OIA is the sovereign wealth fund entity in Oman which invests locally and internationally to achieve financial stability and diversity for the Sultanates economy."
+    }
+  },
+  "Header": {
+    "appTitle": "Next.js Weather",
+    "navLinks": {
+      "week": "This week",
+      "about": "About",
+      "home": "Home",
+      "governance": "Governance",
+      "oia-impact": "OIA Impact",
+      "our-investments": "Our Investments",
+      "potential": "Potential",
+      "media-center": "Media Center",
+      "oman": "Oman",
+      "careers": "Careers",
+      "contact-us": "Contact Us"
+    }
+  },
+
+  "Home": {
+    "title": "Today's weather",
+    "userGreeting": "👋 Welcome, {name}!",
+    "sunny": "Sunny"
+  }
+
+ 
+}

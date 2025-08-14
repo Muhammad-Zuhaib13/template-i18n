@@ -1,0 +1,32 @@
+{
+  
+  "Layout": {
+    "metaData": {
+      "title": "OIA",
+      "description": "تطبيق طقس وهمي بسيط تم إنشاؤه باستخدام Next.js و next-intl."
+    }
+  },
+  "Header": {
+    "appTitle": "تقص نكست چى إس",
+    "navLinks": {
+      "week": "هذا الأسبوع",
+      "about": "نبذة عنا",
+      "home": "الرئيسية",
+      "governance": "المنظمة",
+      "oia-impact": "الاستثمار في OIA",
+      "our-investments": "استثماراتنا",
+      "potential": "محتمل",
+      "media-center": "مركز الوسائط",
+      "oman": "عمان",
+      "careers": "الوظائف",
+      "contact-us": "اتصل بنا"
+    }
+  },
+
+  "Home": {
+    "title": "طقس اليوم",
+    "userGreeting": "👋 مرحباً {name}",
+    "sunny": "مشمس"
+  }
+
+}

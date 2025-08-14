@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  overflow-x: hidden;
+}
+:root{
+  --font-size-heading:36px;
+  --line-height-heading:48px;
+   /* Custom Defines from here  */
+
+  /* --font-size-navbar:16px;
+  --line-height-navbar:100%; */
+
+  /* --line-height-navbar-variant-2:24px;   */
+
+  /* --font-size-btn:14px;
+  --line-height-btn:18px; 
+
+  
+  --font-size-counter-text:64px;
+  --line-height-counter-text:76.8px;
+  
+  
+  --font-size-counter-para:16px;   
+  --line-height-counter-para:21px; 
+  
+  --font-size-section-title:32px;
+  --line-height-section-title:21px;
+
+  --font-size-section-desc:20px;
+  --line-height-section-desc:30px;
+
+  --font-size-card-title:24px;
+  --line-height-card-title:20px;
+
+  --font-size-card-desc:16px;
+  --line-height-card-desc:24px; 
+  */
+  --font-size-navigation:16px;
+  --line-height-navigation:16px;
+
+  --font-size-stats-1:64px;
+  --line-height-stats-1:64px;
+
+  --font-size-stats-2:16px;
+  --line-height-stats-2:16px;
+
+  --font-size-h1-capabilities:32px;
+  --line-height-h1-capabilities:32px;
+
+  --font-size-h1-body-text:20px;
+  --line-height-h1-body-text:30px;
+
+  --font-size-sub-text:24px;
+  --line-height-sub-text:24px;
+
+  --font-size-body-text:16px;
+  --line-height-body-text:24px;
+
+  --font-size-h2-slider:18px;
+  --line-height-h2-slider:30px;
+
+  --font-size-h3-orange-card:24px;
+  --line-height-h3-orange-card:40px;
+
+  
+  --font-size-marketplace-orange-card:32px;
+  --line-height-marketplace-orange-card:44px;
+
+  --font-size-banner-heading:40px;
+  --line-height-banner-heading:56px;
+
+  --font-size-media-room:18px;
+  --line-height-media-room:30px;
+
+  --font-size-footer-heading:32px;
+  --line-height-footer-heading:32px;
+
+  --font-size-footer-1:16px;
+  --line-height-footer-1:16px;
+
+  --font-size-footer-1:14px;
+  --line-height-footer-1:14px;
+
+
+  /* Colors from here */
+
+  --color-primary-1:#FFFFFF;
+  --color-primary-2:#FF7800;
+  --color-primary-3:#D1D1D6;
+  --color-primary-4:#2D13EA;
+
+  --color-secondary-1:#FFF5EA;
+  --color-secondary-2:#1B1B1B;
+  --color-secondary-3:#5D5D5D;
+  --color-secondary-4:#FFC000;
+  --color-secondary-5:#8E8E93;
+  --color-secondary-6:#40E2D2;
+  --color-secondary-7:#50D88D;
+  
+
+
+
+  
+
+}
+.light {
+  --primary: #29b6a3;
+  --secondary: #112138;
+  --background: #f8fafc;
+
+  --text-primary: #252d3e;
+}
+.dark {
+  --primary: white;
+  --secondary: blue;
+  --background: #0f172a;
+
+  --text-primary: #f1f2f3;
+}
